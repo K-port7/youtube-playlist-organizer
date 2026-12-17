@@ -1,0 +1,16 @@
+# --- Secrets and personal data: NEVER commit these ---
+credentials.json
+client_secret*.json
+token*.json
+token.pickle
+comptes/
+config.json
+quota.json
+erreur.log
+
+# --- Python / build ---
+__pycache__/
+*.pyc
+build/
+dist/
+*.spec
