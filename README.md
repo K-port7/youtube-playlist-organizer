@@ -4,6 +4,9 @@
 
 ---
 
+<img width="700" alt="Capture d’écran" src="https://github.com/user-attachments/assets/317f6ce0-d7de-4853-9b7f-7337f5a69e70" />
+
+
 ## English
 
 A small desktop app (Python + Tkinter) to **reorganize a YouTube playlist by hand**: drag and drop videos, compare with the current order, add videos by ID or link, remove, sort, and apply everything to YouTube in as few API calls as possible.
